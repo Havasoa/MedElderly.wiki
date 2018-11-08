@@ -1,4 +1,5 @@
 # Medicine
+
 ## Medicine
 * name : str
 * description : str
@@ -23,17 +24,20 @@
 
 ## Elderly : Person
 * prescriptions : PrescriptionList
+
 ### Behaviour
 * take_medicine(self, medicine)
 
 ## Staff : Person
 * username : str
 * password : str
+
 ### Behaviour
 * __str__(self)
 
 ## Nurse : Staff
 * medicines : Medicine{medicine, amount}
+
 ### Behaviour
 * give_medicine (self, medicine, Elderly)
 * retrieve_medicine (self, medicine)
