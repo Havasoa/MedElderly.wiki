@@ -1,1 +1,1 @@
-# Överblick
+[Klass tabell](https://github.com/Havasoa/MedElderly/wiki/Klass-tabell)
